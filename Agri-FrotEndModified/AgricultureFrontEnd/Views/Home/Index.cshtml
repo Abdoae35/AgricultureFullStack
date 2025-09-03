@@ -1,0 +1,103 @@
+﻿<h2>Welcome!</h2>
+
+@if (!User.Identity.IsAuthenticated)
+{
+    <p>Please <a asp-controller="Account" asp-action="Login">log in</a>.</p>
+}
+else
+{
+    <p>You are logged in as <b>@User.Identity.Name</b>.</p>
+
+    <p>
+        <a asp-controller="Account" asp-action="Logout">
+            Logout
+        </a>
+    </p>
+
+    @if (User.IsInRole("Admin"))
+    {
+        <div class="container mt-4">
+            <h3 class="text-center">Admin Panel</h3>
+            <p class="text-center">Only visible to Admins.</p>
+
+            <div class="row">
+                <!-- Column for adding items (Tree, Location, etc.) -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-header text-center">
+                            <strong>إضافة عناصر</strong>
+                        </div>
+                        <div class="card-body">
+                            <a asp-controller="AddNewTree" asp-action="Create" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اضافه شجرة
+                            </a>
+                            <a asp-controller="AddNewLocation" asp-action="Create" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اضافه عنوان
+                            </a>
+                            <a asp-controller="AddTreeType" asp-action="Create" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اضافة نوع نبات جديد
+                            </a>
+                            <a asp-controller="AddLocationType" asp-action="Create" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اضافة نوع عنوان جديد
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column for user management -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-header text-center">
+                            <strong>إدارة المستخدمين</strong>
+                        </div>
+                        <div class="card-body">
+                            <a asp-controller="Register" asp-action="Register" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اضافة مستخدم
+                            </a>
+                            <a asp-controller="Users" asp-action="ShowUsers" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اظهار جميع المستخدمين
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column for searching and displaying data -->
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <div class="card-header text-center">
+                            <strong>بحث و عرض البيانات</strong>
+                        </div>
+                        <div class="card-body">
+                            <a asp-controller="Search" asp-action="GetStatistics" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                بحث
+                            </a>
+                            <a asp-controller="ShowData" asp-action="AllTrees" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اظهار جميع الاشجار
+                            </a>
+                            <a asp-controller="ShowData" asp-action="AllLocations" class="btn btn-success btn-block" style="background-color: #14ae64; box-shadow: none;">
+                                اظهار جميع العناوين
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    }
+    else if (User.IsInRole("User"))
+    {
+        <h3>User Dashboard</h3>
+        <a asp-controller="AddPlant" asp-action="Create" class="btn btn-success" style="background-color: #14ae64">اضافة زراعة</a>
+        <a asp-controller="UserRecords" asp-action="DataAdded" class="btn btn-success" style="background-color: #14ae64">البينات المضافة</a>
+        
+    }
+    else if(User.IsInRole(nameof(Roles.Viewer)))
+    {
+        <h3>Viewer Dashboard</h3>
+        <a asp-controller="Search" asp-action="GetStatistics" class="btn btn-success"
+           style="background-color: #14ae64;  box-shadow: none;">
+            بحث
+        </a>
+    }
+}

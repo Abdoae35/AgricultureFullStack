@@ -1,0 +1,167 @@
+@model AgricultureFrontEnd.Models.Vm.AfforestationVM.AfforestationPageVM
+
+@{
+ViewBag.Title = "Search Results";
+Layout = "_Layout";
+}
+
+<h3 class="mb-4 text-center">Detailed Results</h3>
+
+@if (Model.TreeDetails == null || !Model.TreeDetails.Any())
+{
+<div class="alert alert-warning text-center">
+    No data found for the selected duration.
+</div>
+}
+else
+{
+<div class="table-responsive mb-4">
+    <table class="table table-hover table-bordered align-middle text-center shadow-sm" id="resultsTable">
+        <thead style="background-color: #14ae64; box-shadow: none;">
+        <tr style="color: white">
+            <th>Date Planted</th>
+            <th>Tree Name</th>
+            <th>Tree Type</th>
+            <th>Location Name</th>
+            <th>Number</th>
+            <th>User Name</th>
+            <th>Delete</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var item in Model.TreeDetails)
+        {
+        <tr data-id="@item.Id" data-treename="@item.TreeName" data-treetype="@item.TreeTypeName" data-number="@item.Number">
+            <td>@item.DateOfPlanted.ToString("yyyy-MM-dd")</td>
+            <td>@item.TreeName</td>
+            <td>@item.TreeTypeName</td>
+            <td>@item.LocationName</td>
+            <td class="tree-number">@item.Number</td>
+            <td>@item.UserName</td>
+            <td>
+                <button class="btn btn-danger delete-btn"
+                        data-id="@item.Id"
+                        data-tree="@item.TreeName"
+                        data-type="@item.TreeTypeName"
+                        data-number="@item.Number">
+                    Delete Record
+                </button>
+            </td>
+        </tr>
+        }
+        </tbody>
+    </table>
+</div>
+
+<h3 class="mb-4 text-center">Summary</h3>
+
+@foreach (var typeGroup in Model.TreeDetails.GroupBy(t => t.TreeTypeName))
+{
+<div class="mb-4 summary-table" data-type="@typeGroup.Key">
+    <div class="table-responsive">
+        <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+            <thead style="background-color: #14ae64; box-shadow: none;">
+            <tr>
+                <th colspan="2" style="color: white; text-align:center;">
+                    @typeGroup.Key
+                </th>
+            </tr>
+            <tr style="color: white">
+                <th>Tree Name</th>
+                <th>Number</th>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var treeGroup in typeGroup.GroupBy(t => t.TreeName))
+            {
+            <tr data-treename="@treeGroup.Key">
+                <td>@treeGroup.Key</td>
+                <td class="tree-sum">@treeGroup.Sum(x => x.Number)</td>
+            </tr>
+            }
+
+            <tr class="type-total" style="background-color: #f1f1f1; font-weight: bold;">
+                <td>Total</td>
+                <td class="type-sum">@typeGroup.Sum(x => x.Number)</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+}
+
+<!-- Grand Total for all tree types -->
+<div class="table-responsive mt-4">
+    <table class="table table-bordered text-center shadow-sm">
+        <thead style="background-color: #14ae64; color: white;">
+        <tr>
+            <th>Total for All Tree Types</th>
+            <th id="grandTotal">@Model.TreeDetails.Sum(x => x.Number)</th>
+        </tr>
+        </thead>
+    </table>
+</div>
+}
+
+@section Scripts {
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).on("click", ".delete-btn", function () {
+        const btn = $(this);
+        const id = btn.data("id");
+        const treeName = btn.data("tree");
+        const typeName = btn.data("type");
+        const number = parseInt(btn.data("number")) || 0;
+
+        if (!confirm(`Are you sure you want to delete the Tree: ${treeName}?`)) {
+            return;
+        }
+
+        $.ajax({
+            url: '/Search/DeleteRecord',
+            type: 'POST',
+            data: { id: id },
+            success: function (res) {
+                if (res.success) {
+                    // Remove row from details table
+                    const row = btn.closest("tr");
+                    row.fadeOut(400, function () { $(this).remove(); });
+
+                    // Update grand total
+                    let grandTotal = parseInt($("#grandTotal").text()) || 0;
+                    $("#grandTotal").text(grandTotal - number);
+
+                    // Update summary tree row
+                    const summaryRow = $(`.summary-table[data-type='${typeName}'] tr[data-treename='${treeName}'] .tree-sum`);
+                    if (summaryRow.length) {
+                        let current = parseInt(summaryRow.text()) || 0;
+                        if (current - number > 0) {
+                            summaryRow.text(current - number);
+                        } else {
+                            summaryRow.closest("tr").remove(); // remove tree row if 0
+                        }
+                    }
+
+                    // Update type total
+                    const typeSumCell = $(`.summary-table[data-type='${typeName}'] .type-sum`);
+                    if (typeSumCell.length) {
+                        let typeSum = parseInt(typeSumCell.text()) || 0;
+                        let newTypeSum = typeSum - number;
+                        typeSumCell.text(newTypeSum);
+
+                        // Remove whole summary table if type total becomes 0
+                        if (newTypeSum <= 0) {
+                            $(`.summary-table[data-type='${typeName}']`).remove();
+                        }
+                    }
+                } else {
+                    alert(res.message || "Error deleting record.");
+                }
+            },
+            error: function () {
+                alert("Something went wrong while deleting.");
+            }
+        });
+    });
+</script>
+}

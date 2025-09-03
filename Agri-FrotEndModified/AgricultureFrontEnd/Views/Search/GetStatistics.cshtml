@@ -1,0 +1,141 @@
+@model AfforestationSearchVM
+
+@{
+    ViewBag.Title = "Make Search";
+    Layout = "_Layout";
+}
+
+<div class="container mt-5">
+    <form asp-action="GetStatistics" asp-controller="Search" method="post" class="p-4 bg-light rounded shadow-sm mx-auto" style="max-width: 500px;">
+        @Html.AntiForgeryToken()
+
+        <h4 class="mb-4 text-center">Select Duration & Filters</h4>
+
+        <div class="text-danger mb-3"></div>
+
+        <!-- From Date -->
+        <div class="mb-3">
+            <label asp-for="FromDate" class="form-label">From Date</label>
+            <input asp-for="FromDate" type="date" class="form-control" />
+            <span asp-validation-for="FromDate" class="text-danger"></span>
+        </div>
+
+        <!-- To Date -->
+        <div class="mb-3">
+            <label asp-for="ToDate" class="form-label">To Date</label>
+            <input asp-for="ToDate" type="date" class="form-control" />
+            <span asp-validation-for="ToDate" class="text-danger"></span>
+        </div>
+
+        <!-- User -->
+        <div class="mb-3">
+            <label asp-for="SelectedUserId" class="form-label">Select User</label>
+            <select asp-for="SelectedUserId" asp-items="Model.Users" class="form-select">
+                <option value="">-- Select User --</option>
+            </select>
+            <span  class="text-danger"></span>
+        </div>
+
+        <!-- Location -->
+        <div class="mb-3">
+            <label asp-for="SelectedLocationId" class="form-label">Select Location</label>
+            <select asp-for="SelectedLocationId" asp-items="Model.Locations" class="form-select">
+                <option value="">-- Select Location --</option>
+            </select>
+            <span  class="text-danger"></span>
+        </div>
+
+        <!-- Tree -->
+        <div class="mb-3">
+            <label asp-for="SelectedTreeId" class="form-label">Select Tree</label>
+            <select asp-for="SelectedTreeId" asp-items="Model.Trees" class="form-select">
+                <option value="">-- Select Tree --</option>
+            </select>
+            <span  class="text-danger"></span>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn-success w-100" style="background-color: #14ae64; box-shadow: none;">
+            Search
+        </button>
+    </form>
+
+    <!-- ===== Last 30 Summary ===== -->
+    <div class="mt-5">
+        <h4 class="text-center mb-3">Summary for Last 30 Days</h4>
+
+        <div class="row">
+            <!-- By Tree -->
+            <div class="col-md-6 mb-3">
+                @if (Model.LastMonthSummary != null && Model.LastMonthSummary.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+                            <thead style="background-color: #14ae64; box-shadow: none;">
+                                <tr style="color: white">
+                                    <th>Tree Name</th>
+                                    <th>Total Number</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.LastMonthSummary)
+                                {
+                                    <tr>
+                                        <td>@item.TreeName</td>
+                                        <td>@item.TotalPlanted</td>
+                                    </tr>
+                                }
+                                <tr style="background-color: #f1f1f1; font-weight: bold;">
+                                    <td>Total </td>
+                                    <td>@Model.LastMonthSummary.Sum(x => x.TotalPlanted)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="alert alert-info text-center">
+                        No planting data found for last 30 Days!
+                    </div>
+                }
+            </div>
+
+            <!-- By Type -->
+            <div class="col-md-6 mb-3">
+                @if (Model.TypeSummary != null && Model.TypeSummary.Any())
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+                            <thead style="background-color: #14ae64; box-shadow: none;">
+                                <tr style="color: white">
+                                    <th>Type Name</th>
+                                    <th>Total Number</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.TypeSummary)
+                                {
+                                    <tr>
+                                        <td>@item.TypeName</td>
+                                        <td>@item.Count</td>
+                                    </tr>
+                                }
+                                <tr style="background-color: #f1f1f1; font-weight: bold;">
+                                    <td>Total </td>
+                                    <td>@Model.TypeSummary.Sum(x => x.Count)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <div class="alert alert-info text-center">
+                        No type summary data found for last 30 Days!
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

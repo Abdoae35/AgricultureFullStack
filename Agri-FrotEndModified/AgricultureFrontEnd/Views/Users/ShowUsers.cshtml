@@ -1,0 +1,54 @@
+@model List<UserReadVM>
+@{
+    ViewBag.Title = "Show All Users";
+    Layout = "_Layout";
+}
+
+<h3 class="mb-4 text-center">All Users</h3>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning text-center">
+        No Users Found.
+    </div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+            <thead style="background-color: #14ae64; box-shadow: none;">
+                <tr style="color: white">
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Delete User</th>
+                </tr>
+            </thead>
+            <tbody id="usersTableBody">
+                @await Html.PartialAsync("_UsersTable", Model)
+            </tbody>
+        </table>
+    </div>
+}
+
+<script>
+    async function deleteUser(id, name) {
+        if (!confirm(`Are you sure you want to delete the account: ${name}?`)) return;
+
+        const token = document.querySelector('input[name="__RequestVerificationToken"]')?.value;
+
+        const response = await fetch(`/Users/DeleteUser/${id}`, {
+            method: "DELETE",
+            headers: {
+                "RequestVerificationToken": token
+            }
+        });
+
+        if (response.ok) {
+            const newBody = await response.text();
+            document.querySelector("#usersTableBody").innerHTML = newBody;
+        } else {
+            alert("User Has Records Delete his records first!");
+        }
+    }
+</script>

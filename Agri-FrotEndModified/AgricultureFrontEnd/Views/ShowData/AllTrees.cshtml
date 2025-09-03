@@ -1,0 +1,67 @@
+@model List<TreeReadVM>
+
+@{
+    ViewBag.Title = "Show All Trees";
+    Layout = "_Layout";
+    var groupedTrees = Model.GroupBy(t => t.Type); // Group trees by Type
+}
+
+<h3 class="mb-4 text-center">All Trees</h3>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning text-center">No Trees Found.</div>
+}
+else
+{
+    @foreach (var group in groupedTrees)
+    {
+        <div class="table-responsive mb-4">
+            <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+                <thead style="background-color: #14ae64; box-shadow: none;">
+                    <tr style="color: white">
+                        <th colspan="2">@group.Key</th> <!-- Tree Type Headline -->
+                    </tr>
+                    <tr style="color: white">
+                        <th>Tree Name</th>
+                        <th>Delete Tree</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @foreach (var item in group)
+                {
+                    <tr data-id="@item.Id">
+                        <td>@item.Name</td>
+                        <td>
+                            <button class="btn btn-danger delete-tree" data-id="@item.Id">
+                                حذف الشجرة
+                            </button>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    }
+}
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).on("click", ".delete-tree", function () {
+            let id = $(this).data("id");
+            if (confirm("Are you sure you want to delete this tree?")) {
+                $.ajax({
+                    url: `/ShowData/DeleteTree/${id}`,
+                    type: "DELETE",
+                    success: function (res) {
+                        if (res.success) {
+                            $(`tr[data-id=${id}]`).remove();
+                           
+                        } 
+                    }
+                });
+            }
+        });
+    </script>
+}

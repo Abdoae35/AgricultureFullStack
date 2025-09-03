@@ -1,0 +1,340 @@
+[
+  {
+    "ContainingType": "Agriculture.API.Controllers.AfforestationController",
+    "Method": "Delete",
+    "RelativePath": "api/afforestation/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.AfforestationController",
+    "Method": "Insert",
+    "RelativePath": "api/afforestation/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "afforestationAddDto",
+        "Type": "Agriculiture.BLL.Dtos.AfforestationAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.AfforestationController",
+    "Method": "Search",
+    "RelativePath": "api/afforestation/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Agriculiture.BLL.Dtos.AfforestationSearchRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationController",
+    "Method": "Add",
+    "RelativePath": "Location/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Agriculiture.BLL.Dtos.LocationDto.LocationNameAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationController",
+    "Method": "Delete",
+    "RelativePath": "Location/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationController",
+    "Method": "GetAll",
+    "RelativePath": "Location/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationTypeController",
+    "Method": "AddNewType",
+    "RelativePath": "LocationType/AddNewType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "locationTypeAddDto",
+        "Type": "Agriculiture.BLL.Dtos.LocationTypeDto.LocationTypeAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationTypeController",
+    "Method": "Delete",
+    "RelativePath": "LocationType/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationTypeController",
+    "Method": "GetAll",
+    "RelativePath": "LocationType/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.LocationTypeController",
+    "Method": "GetById",
+    "RelativePath": "LocationType/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeController",
+    "Method": "Add",
+    "RelativePath": "Tree/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nameAddTreeName",
+        "Type": "Agriculiture.BLL.Dtos.TreeDto.TreeNameAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeController",
+    "Method": "Delete",
+    "RelativePath": "Tree/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeController",
+    "Method": "GetAll",
+    "RelativePath": "Tree/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeTypeController",
+    "Method": "AddNewType",
+    "RelativePath": "TreeType/AddNewType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "treeDto",
+        "Type": "Agriculiture.BLL.Dtos.TreeTypeDto.TreeTypeAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeTypeController",
+    "Method": "DeleteTypes",
+    "RelativePath": "TreeType/DeleteTypes/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.TreeTypeController",
+    "Method": "GetAllTreeType",
+    "RelativePath": "TreeType/GetAllTreeType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "AddNewUser",
+    "RelativePath": "User/AddNewUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "Agriculiture.BLL.Dtos.UserDto.UserAddDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "DeleteUser",
+    "RelativePath": "User/DeleteUser/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "GetAll",
+    "RelativePath": "User/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "GetById",
+    "RelativePath": "User/GetById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "Login",
+    "RelativePath": "User/Login/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Agriculiture.BLL.Dtos.RegisterAndLoginDto.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "Register",
+    "RelativePath": "User/Register/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Agriculiture.BLL.Dtos.RegisterAndLoginDto.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Agriculture.API.Controllers.UserController",
+    "Method": "RegisterAdmin",
+    "RelativePath": "User/RegisterAdmin/register-admin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Agriculiture.BLL.Dtos.RegisterAndLoginDto.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

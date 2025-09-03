@@ -1,0 +1,17 @@
+@model List<UserReadVM>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Name</td>
+        <td>@item.Email</td>
+        <td>@item.Role.ToString()</td>
+        <td>
+            <a href="javascript:void(0)" 
+               class="btn btn-danger"
+               onclick="deleteUser(@item.Id, '@item.Name')">
+                حذف المستخدم
+            </a>
+        </td>
+    </tr>
+}

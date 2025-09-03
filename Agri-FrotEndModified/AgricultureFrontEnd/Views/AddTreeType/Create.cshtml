@@ -1,0 +1,101 @@
+@model TreeTypePageVM
+
+@{
+    ViewBag.Title = "Add New Tree Type";
+    Layout = "_Layout";
+}
+
+<form id="treeForm" class="p-4 bg-light rounded shadow-sm"
+      style="max-width: 500px; margin: auto;">
+    @Html.AntiForgeryToken()
+
+    <h4 class="mb-4 text-center">Add New Plant Type</h4>
+
+    <div class="form-group mb-3">
+        <label class="form-label">Plant Type Name</label>
+        <input asp-for="AddModel.Type" class="form-control" id="treeTypeInput" placeholder="Enter tree type name..." />
+        <span id="errorMsg" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100"
+            style="background-color: #14ae64; box-shadow: none;">
+        Submit
+    </button>
+</form>
+
+<br />
+
+<h3 class="mb-4 text-center">All Plant Types</h3>
+
+<div class="table-responsive">
+    <table class="table table-hover table-bordered align-middle text-center shadow-sm">
+        <thead style="background-color: #14ae64; box-shadow: none;">
+            <tr style="color: white">
+                <th>Plant Type Name</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody id="treeTableBody">
+            @await Html.PartialAsync("_TreeTypeTable", Model.AllTypes)
+        </tbody>
+    </table>
+</div>
+
+<script>
+    // 🔹 Handle Add
+    document.getElementById("treeForm").addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("treeTypeInput").value.trim();
+        const errorSpan = document.getElementById("errorMsg");
+
+        if (name === "") {
+            errorSpan.textContent = "Tree Type Name cannot be empty.";
+            return;
+        } else {
+            errorSpan.textContent = "";
+        }
+
+        const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+
+        const response = await fetch("/AddTreeType/Create", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "RequestVerificationToken": token
+            },
+            body: JSON.stringify({
+                AddModel: { Type: name }
+            })
+        });
+
+        if (response.ok) {
+            const newBody = await response.text();
+            document.querySelector("#treeTableBody").innerHTML = newBody;
+            document.getElementById("treeTypeInput").value = "";
+        } else {
+            alert("Error adding tree type.");
+        }
+    });
+
+    // 🔹 Handle Delete
+    async function deleteTreeType(id, name) {
+        if (!confirm(`Are you sure you want to delete: ${name}?`)) return;
+
+        const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+
+        const response = await fetch(`/AddTreeType/Delete/${id}`, {
+            method: "DELETE",
+            headers: {
+                "RequestVerificationToken": token
+            }
+        });
+
+        if (response.ok) {
+            const newBody = await response.text();
+            document.querySelector("#treeTableBody").innerHTML = newBody;
+        } else {
+            alert("Error deleting tree type.");
+        }
+    }
+</script>

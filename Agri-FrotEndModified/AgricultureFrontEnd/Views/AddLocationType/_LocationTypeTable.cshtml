@@ -1,0 +1,15 @@
+@model List<LocationTypeReadVm>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.LocationType</td>
+        <td>
+            <a href="javascript:void(0)" 
+               class="btn btn-danger"
+               onclick="deleteType(@item.Id, '@item.LocationType')">
+                Delete
+            </a>
+        </td>
+    </tr>
+}

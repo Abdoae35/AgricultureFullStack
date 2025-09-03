@@ -1,0 +1,457 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/obj/Debug/net8.0/scopedcss/projectbundle/AgricultureFrontEnd.bundle.scp.css",
+      "PackagePath": "staticwebassets/AgricultureFrontEnd.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/animate.min.css",
+      "PackagePath": "staticwebassets/css/animate.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/flaticon-set.css",
+      "PackagePath": "staticwebassets/css/flaticon-set.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/font-awesome.min.css",
+      "PackagePath": "staticwebassets/css/font-awesome.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/helper.css",
+      "PackagePath": "staticwebassets/css/helper.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/magnific-popup.css",
+      "PackagePath": "staticwebassets/css/magnific-popup.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/shop.css",
+      "PackagePath": "staticwebassets/css/shop.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/style.css",
+      "PackagePath": "staticwebassets/css/style.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/swiper-bundle.min.css",
+      "PackagePath": "staticwebassets/css/swiper-bundle.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/unit-test.css",
+      "PackagePath": "staticwebassets/css/unit-test.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/css/validnavs.css",
+      "PackagePath": "staticwebassets/css/validnavs.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-brands-400.woff",
+      "PackagePath": "staticwebassets/fonts/fa-brands-400.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-brands-400.woff2",
+      "PackagePath": "staticwebassets/fonts/fa-brands-400.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-duotone-900.woff",
+      "PackagePath": "staticwebassets/fonts/fa-duotone-900.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-duotone-900.woff2",
+      "PackagePath": "staticwebassets/fonts/fa-duotone-900.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-light-300.woff",
+      "PackagePath": "staticwebassets/fonts/fa-light-300.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-light-300.woff2",
+      "PackagePath": "staticwebassets/fonts/fa-light-300.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-regular-400.woff",
+      "PackagePath": "staticwebassets/fonts/fa-regular-400.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-regular-400.woff2",
+      "PackagePath": "staticwebassets/fonts/fa-regular-400.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-solid-900.woff",
+      "PackagePath": "staticwebassets/fonts/fa-solid-900.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/fa-solid-900.woff2",
+      "PackagePath": "staticwebassets/fonts/fa-solid-900.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/flaticon.eot",
+      "PackagePath": "staticwebassets/fonts/flaticon.eot"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/flaticon.ttf",
+      "PackagePath": "staticwebassets/fonts/flaticon.ttf"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/flaticon.woff",
+      "PackagePath": "staticwebassets/fonts/flaticon.woff"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/fonts/flaticon.woff2",
+      "PackagePath": "staticwebassets/fonts/flaticon.woff2"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/icon.png",
+      "PackagePath": "staticwebassets/icon.png"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/ScrollOnReveal.js",
+      "PackagePath": "staticwebassets/js/ScrollOnReveal.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/ScrollTrigger.min.js",
+      "PackagePath": "staticwebassets/js/ScrollTrigger.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/SplitText.min.js",
+      "PackagePath": "staticwebassets/js/SplitText.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/YTPlayer.min.js",
+      "PackagePath": "staticwebassets/js/YTPlayer.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/circle-progress.js",
+      "PackagePath": "staticwebassets/js/circle-progress.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/circular-text.js",
+      "PackagePath": "staticwebassets/js/circular-text.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/count-to.js",
+      "PackagePath": "staticwebassets/js/count-to.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/gsap.js",
+      "PackagePath": "staticwebassets/js/gsap.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/imagesloaded.pkgd.min.js",
+      "PackagePath": "staticwebassets/js/imagesloaded.pkgd.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/isotope.pkgd.min.js",
+      "PackagePath": "staticwebassets/js/isotope.pkgd.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/jquery-3.6.0.min.js",
+      "PackagePath": "staticwebassets/js/jquery-3.6.0.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/jquery.appear.js",
+      "PackagePath": "staticwebassets/js/jquery.appear.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/jquery.lettering.min.js",
+      "PackagePath": "staticwebassets/js/jquery.lettering.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/jquery.nice-select.min.js",
+      "PackagePath": "staticwebassets/js/jquery.nice-select.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/jquery.scrolla.min.js",
+      "PackagePath": "staticwebassets/js/jquery.scrolla.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/magnific-popup.min.js",
+      "PackagePath": "staticwebassets/js/magnific-popup.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/main.js",
+      "PackagePath": "staticwebassets/js/main.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/progress-bar.min.js",
+      "PackagePath": "staticwebassets/js/progress-bar.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/swiper-bundle.min.js",
+      "PackagePath": "staticwebassets/js/swiper-bundle.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/js/validnavs.js",
+      "PackagePath": "staticwebassets/js/validnavs.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Desktop/Agri-FrotEndModified/AgricultureFrontEnd/wwwroot/mail/contact.php",
+      "PackagePath": "staticwebassets/mail/contact.php"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.AgricultureFrontEnd.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.AgricultureFrontEnd.props",
+      "PackagePath": "build\\AgricultureFrontEnd.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.AgricultureFrontEnd.props",
+      "PackagePath": "buildMultiTargeting\\AgricultureFrontEnd.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.AgricultureFrontEnd.props",
+      "PackagePath": "buildTransitive\\AgricultureFrontEnd.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

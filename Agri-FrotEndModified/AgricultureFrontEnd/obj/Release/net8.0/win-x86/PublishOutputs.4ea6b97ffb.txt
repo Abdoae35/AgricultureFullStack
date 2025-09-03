@@ -1,0 +1,14 @@
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\AgricultureFrontEnd.exe
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\appsettings.Development.json
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\appsettings.json
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\AgricultureFrontEnd.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\AgricultureFrontEnd.deps.json
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\AgricultureFrontEnd.runtimeconfig.json
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\AgricultureFrontEnd.pdb
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\Microsoft.Extensions.Options.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\System.Security.Cryptography.Pkcs.dll
+C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\obj\Release\net8.0\win-x86\PubTmp\Out\System.Security.Cryptography.Xml.dll

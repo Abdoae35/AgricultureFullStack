@@ -1,0 +1,117 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AgricultureFrontEnd
+build_property.RootNamespace = AgricultureFrontEnd
+build_property.ProjectDir = C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Ayman Elsheref\Desktop\AgriFrontEnd\AgricultureFrontEnd
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddLocationType/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTG9jYXRpb25UeXBlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddLocationType/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTG9jYXRpb25UeXBlXFN1Y2Nlc3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddNewLocation/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTmV3TG9jYXRpb25cQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddNewLocation/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTmV3TG9jYXRpb25cU3VjY2Vzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddNewTree/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTmV3VHJlZVxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddNewTree/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkTmV3VHJlZVxTdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddPlant/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkUGxhbnRcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddPlant/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkUGxhbnRcU3VjY2Vzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddTreeType/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkVHJlZVR5cGVcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/AddTreeType/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRkVHJlZVR5cGVcU3VjY2Vzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Register/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0ZXJcUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Register/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0ZXJcU3VjY2Vzcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Search/GetStatistics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXEdldFN0YXRpc3RpY3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Search/SearchResults.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VhcmNoXFNlYXJjaFJlc3VsdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/ShowData/AllLocations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hvd0RhdGFcQWxsTG9jYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/ShowData/AllTrees.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hvd0RhdGFcQWxsVHJlZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Users/ShowUsers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXNlcnNcU2hvd1VzZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ayman Elsheref/Desktop/AgriFrontEnd/AgricultureFrontEnd/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-rvk147eb0q

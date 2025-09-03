@@ -1,0 +1,15 @@
+@model List<TreeTypeReadVM>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Type</td>
+        <td>
+            <a href="javascript:void(0)"
+               class="btn btn-danger"
+               onclick="deleteTreeType(@item.Id, '@item.Type')">
+                Delete
+            </a>
+        </td>
+    </tr>
+}
